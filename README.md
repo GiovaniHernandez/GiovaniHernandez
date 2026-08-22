@@ -1,13 +1,14 @@
   # Hi, Im Giovani Hernandez
   
   ## 👤 About Me
-  Driven by a passion for information security, I leverage my diverse programming background to quickly master new technologies and support robust security postures.   I bring a proactive, problem-solving mindset to collaborative teams, always viewing system errors as opportunities for remediation. I look forward to applying my     adaptability and strong core values to defend diverse organizations against evolving cyber threats.
- 
+My experience in software development enables me to quickly grasp new security tools and establish a solid base in information security. I thrive in collaborative environment, treating system errors as blueprints for better defenses rather than just problems. I aim to utilize this adaptable, solution-oriented approach to protect data and assist an organization's security goals.
+
   
  ### 🛠️ Tech Stack
   * **Languages**: JavaScript | Python | Java | SQL
-  * **Interests**: Cybersecurity | Secure Coding | Vulnerability Assessment
   * **Soft Skills**: Teamwork | Fast Learner |   Problem Solving
 
-
-
+#### Cybersecurity Interests
+* 🛡️ **Information Security Foundations**
+* 🔍 **Vulnerability Identification & Remediation**
+* 👥 **Secure Code Practices (DevSecOps)**
